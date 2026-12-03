@@ -1,8 +1,8 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
-// One funny line: the phone that scolds you for screen time becomes the
-// very thing you use to look up the cure — the twist is the punchline,
-// every word earns its place, and it lands on the first read.
+// One funny line: the phone scolds you for screen time, then becomes the
+// very tool you use to look up the cure it prescribed — the twist is the
+// punchline, every word earns its place, and it lands on the first read.
 const line =
   "My phone's screen time report told me to touch grass — so I googled what grass feels like.";
 
